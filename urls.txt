@@ -1,0 +1,13 @@
+https://google.com
+https://example.com/login?id=5
+https://paypal.com@evil.com/verify?account=123
+http://192.168.1.5/update?free=1
+https://secure.login.paypal.verify.example.com/login
+https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+http://login.paypal.verify@192.168.1.5/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+https://bit.ly/abc123
+https://xn--pypal-4ve.com/login
+https://paypal-secure-login.com
+http://pay-pal-account-verify.com
+https://free-prize.top/claim
+https://www.paypal.com/signin

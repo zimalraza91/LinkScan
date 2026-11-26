@@ -1,0 +1,32 @@
+==================================================
+LinkScan Report - Phishing URL Analyzer
+By: Zimal - PNY Trainings
+Date: 26 November 2026, 16:15
+Note: URLs were only read as text, never opened.
+==================================================
+
+URL     : https://bit.ly/4zJ8YWi
+Scheme  : https
+Host    : bit.ly
+Path    : /4zJ8YWi
+Query   : 
+Problems:
+  - Shortener: host is a known short-link site (bit.ly)
+Tip: if this is YOUR OWN short link, type EXPAND https://bit.ly/4zJ8YWi
+     in LinkScan to find the real site, then score that too.
+Score   : 25 / 100
+Verdict : LOW RISK - a small warning sign
+--------------------------------------------------
+URL     : https://l.meta.ai/?u=https://en.wikipedia.org/wiki/Phishing&h=AUA52Km17ULwJoDGiSOg25ryuJ-S65K4GZyLEBVR8uKXBTdkpZ0EHGK9W2bJSBD1x7TBykOd2kSgMBX0pf_aKBuZxMz4q8aw0TVCZj8HQ0OFo83K8VPOeA
+Scheme  : https
+Host    : l.meta.ai
+Path    : /
+Query   : u=https://en.wikipedia.org/wiki/Phishing&h=AUA52Km17ULwJoDGiSOg25ryuJ-S65K4GZyLEBVR8uKXBTdkpZ0EHGK9W2bJSBD1x7TBykOd2kSgMBX0pf_aKBuZxMz4q8aw0TVCZj8HQ0OFo83K8VPOeA
+Problems:
+  - Overlong URL: longer than 75 characters
+Score   : 10 / 100
+Verdict : LOW RISK - a small warning sign
+--------------------------------------------------
+
+Summary: 2 URLs checked - 0 safe, 2 risky.
+End of report.
